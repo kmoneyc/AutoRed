@@ -198,3 +198,20 @@ You are free to use, copy, modify, and distribute this software, but you **must*
 Made by **[Supriya Gope (Gopi)]** — [github.com/Gopi360](https://github.com/Gopi360)
 
 If this helped you, consider giving the repo a ⭐ on GitHub!
+---
+
+## GitHub Actions scheduled hosting
+
+This fork includes a ready-to-use GitHub Actions workflow:
+
+```txt
+.github/workflows/redeem.yml
+```
+
+See:
+
+```txt
+GITHUB_ACTIONS_SETUP.md
+```
+
+for setup instructions.
